@@ -2,7 +2,7 @@
 
 ## OBJETIVO
 Gerar duas imagem PNG mostrando layouts da home de um novo website:
-1) Versão desktop.  Largura da imagem = 1350px
+1) Versão desktop. Largura da imagem = 1350px
 2) Versão mobile. Largura da imagem = ???px
 
 ## ESTRUTURA DO WEBSITE & DIMENSÕES
@@ -23,11 +23,20 @@ Os únicos filhos do <body> são o <header>, <main> e <footer> e cada um desses 
 - O <section> centraliza na tela o conteúdo principal daquele layer.
     - Na versão desktop o section terá 1150px de largura
     - Na versão mobile o section terá 100% de largura, com 15px de margem em ambas laterais
+- As tags <section> podem ou não estar envelopadas por uma <div>.  Se for envelopada por uma <div>, muito provavelmente ela terá um id ou uma classe que o CSS utilizará para adiconar cor ou imagem de fundo que extendem infinitamente para as laterais do <section>..
+Exemplo:
+-   <div id="news"><section><div class="content></div></section></div>
 
-A <div class="content"> não é obrigatória
+A <div class="content"> não é obrigatória entre os 3 filhos do <body>.
 - A <div class="content"> vai criar paddings laterais, acima e abaixo, evitando que o conteúdo de uma layer toque verticalmente no conteúdo do outro layer.
 
-Cada <section>
+### Header
+O header normalmente abriga o logo e nome da organização, uma tag <nav> para o menu principal, ícones de botões sociais, botões para fazer doações (quando se trata de layout de igreja), quicklinks, etc...
+
+O menu principal de navegação é apresentado da seguinte forma:
+-   Desktop: horizontalmente, com os links/botões mostrndo as opções de primeiro nível.  
+
+Quanto exitem subníveis para uma determinada oção de menu, será usada uma seta ou triângulo apontando para baixo, na extremidade direita da tag <li> indicando a existência de sub-menus.
 
 
 
