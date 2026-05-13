@@ -1,0 +1,64 @@
+# PROMPT PARA CRIAÇÃO DE LAYOUT NOVO CLIENTE
+
+## OBJETIVO
+Gerar duas imagem PNG mostrando layouts da home de um novo website:
+1) Versão desktop.  Largura da imagem = 1350px
+2) Versão mobile. Largura da imagem = ???px
+
+## ESTRUTURA DO WEBSITE & DIMENSÕES
+O HTML do <body> a ser renderiazado vai serguir a estrutura mínima abaixo.  
+É importante entender a estrutura do HTML porque ela vai definir algumas dimensões importantes que vão variar entre as versões desktop e mobile.
+
+Estrutura mínima do <body> do HTML do website:
+<body>
+    <header><section></section></header>
+    <main>
+        <section><div class="content"></div></section>
+    </main>
+    <footer><section></section></footer>
+</body>
+
+Os únicos filhos do <body> são o <header>, <main> e <footer> e cada um desses filhos sempre vão ter uma ou mais <section>.
+
+- O <section> centraliza na tela o conteúdo principal daquele layer.
+    - Na versão desktop o section terá 1150px de largura
+    - Na versão mobile o section terá 100% de largura, com 15px de margem em ambas laterais
+
+A <div class="content"> não é obrigatória
+- A <div class="content"> vai criar paddings laterais, acima e abaixo, evitando que o conteúdo de uma layer toque verticalmente no conteúdo do outro layer.
+
+Cada <section>
+
+
+
+
+
+
+
+
+
+O layout deve ser dividido em layers horizontais, cada um representando uma sessão/assunto
+O HTML que montará esse website terá a seguinte estrutura básica:
+
+No primeiro layout, considerado o header do website, deve haver o logo à esquerda ou centro, o primeiro nível do menu horizontal conforme listado abaixo, e os botões de mídia social e botão "Online Giving com um certo destaque.
+Home
+Our Parish
+Masses & Devotions (indicando que há opções de submenu)
+Sacraments (indicando que há opções de submenu)
+Ministries
+
+Faith Formation
+News & Events (indicando que há opções de submenu)
+No segundo layer uma foto da igreja com horário das missas e botão para Request Mass Intention
+No terceiro layer o slide show com as news, seguindo as epecificações abaixo:
+3 ou 4 imgens tamanho tal
+setas de indicação 
+O quarto layer divide a página em duas metades:
+Na metade da esquerda botões para highights da igreja:
+Calendar of Events - mostrando as atividades do dia
+rotator com sponsor, com botão para "Become a sponsor"
+No último layer, o footer bla bla bla
+O layout deverá ter as seguintes cores:
+primaria = #??????
+complementar = #??????
+alternativa = #????????
