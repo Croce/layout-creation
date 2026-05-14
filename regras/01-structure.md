@@ -1,9 +1,9 @@
-# PROMPT PARA CRIAÇÃO DE LAYOUT NOVO CLIENTE
+# ESTRUTURA GERAL DO WEBSITE
 
 ## OBJETIVO
-Gerar duas imagem PNG mostrando layouts da home de um novo website:
-1) Versão desktop. Largura da imagem = 1350px
-2) Versão mobile. Largura da imagem = ???px
+Gerar dois imagem PNG mostrando layout da home de um novo website:
+- Versão desktop. Largura da imagem = 1350px
+
 
 ## ESTRUTURA DO WEBSITE & DIMENSÕES
 O HTML do <body> a ser renderiazado vai serguir a estrutura mínima abaixo.  
@@ -18,25 +18,37 @@ Estrutura mínima do <body> do HTML do website:
     <footer><section></section></footer>
 </body>
 
-Os únicos filhos do <body> são o <header>, <main> e <footer> e cada um desses filhos sempre vão ter uma ou mais <section>.
+Os únicos filhos do <body> são o <header>, <main> e <footer> e cada um desses filhos sempre vão ter uma ou mais tags <section>.
 
-- O <section> centraliza na tela o conteúdo principal daquele layer.
-    - Na versão desktop o section terá 1150px de largura
-    - Na versão mobile o section terá 100% de largura, com 15px de margem em ambas laterais
+- O <section> centraliza na tela o conteúdo principal daquela camada.
+    - Na versão desktop o section terá 1150px de largura.
+    - Na versão mobile o section terá 100% de largura, com 15px de margem em cada lateral.
 - As tags <section> podem ou não estar envelopadas por uma <div>.  Se for envelopada por uma <div>, muito provavelmente ela terá um id ou uma classe que o CSS utilizará para adiconar cor ou imagem de fundo que extendem infinitamente para as laterais do <section>..
 Exemplo:
--   <div id="news"><section><div class="content></div></section></div>
+-   <div id="news"><section><div class="content"></div></section></div>
 
-A <div class="content"> não é obrigatória entre os 3 filhos do <body>.
-- A <div class="content"> vai criar paddings laterais, acima e abaixo, evitando que o conteúdo de uma layer toque verticalmente no conteúdo do outro layer.
+A <div class="content"> não é obrigatória nos 3 filhos do <body>.
+- A <div class="content"> vai criar paddings laterais, acima e abaixo, evitando que o conteúdo de uma camada toque verticalmente no conteúdo da outra camada.
 
 ### Header
 O header normalmente abriga o logo e nome da organização, uma tag <nav> para o menu principal, ícones de botões sociais, botões para fazer doações (quando se trata de layout de igreja), quicklinks, etc...
 
 O menu principal de navegação é apresentado da seguinte forma:
--   Desktop: horizontalmente, com os links/botões mostrndo as opções de primeiro nível.  
+-   Desktop: horizontalmente, com os links/botões mostrndo as opções de primeiro nível. 
+-   Mobile: Um ícone sandwich deve esconder o menu num dos cantos superiores do webiste.  Ao clicar no ícone, o menu abre verticalmente mostranso o primeiro nível de opção do menu.  Os outros níves também abrirão verticalmente ao clicar no item parente.
 
-Quanto exitem subníveis para uma determinada oção de menu, será usada uma seta ou triângulo apontando para baixo, na extremidade direita da tag <li> indicando a existência de sub-menus.
+Quanto existir subníveis para uma determinada oção de menu, será usada uma seta ou triângulo apontando para baixo, na extremidade direita da tag <li> indicando a existência de sub-menus.
+
+### MAIN
+Deverá conter pelo menos uma camada com a estrutura mínima <section><div class="content"></div></section>.
+Outras camadas podem compor o <main>, dando uma variação de visual à página, usando diferentes cores de background e distribuição do conteúdo.
+
+### FOOTER
+Deverá conter o endereço da organização.
+Outros elementos opcionais são:
+- Um retângulo pequeno contendo o Google Map com a localização da organização
+- Formulário para "Subscribe to our Mailing List"
+- Ícones para as mídias sociais (Facebood, Instagram, YouTube, etc...)
 
 
 
